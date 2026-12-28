@@ -1,0 +1,104 @@
+{
+ "lines": [
+  {
+   "n": 1,
+   "ch": 1,
+   "who": "US",
+   "style": "low, tense, on guard",
+   "text": "Eyes open. Nobody touches anything.",
+   "file": "001_US.wav",
+   "ok": true
+  },
+  {
+   "n": 2,
+   "ch": 1,
+   "who": "CA",
+   "style": "small guilty voice",
+   "text": "Sorry... was that the door?",
+   "file": "002_CA.wav",
+   "ok": true
+  },
+  {
+   "n": 3,
+   "ch": 1,
+   "who": "DE",
+   "style": "quick, focused, typing",
+   "text": "Locked. Give me one minute.",
+   "file": "003_DE.wav",
+   "ok": true
+  },
+  {
+   "n": 4,
+   "ch": 1,
+   "who": "CA",
+   "style": "shocked, then ashamed",
+   "text": "My helmet! ... Sorry.",
+   "file": "004_CA.wav",
+   "ok": true
+  },
+  {
+   "n": 5,
+   "ch": 1,
+   "who": "AU",
+   "style": "relaxed, smiling",
+   "text": "Relax, mate. Our spiders are worse.",
+   "file": "005_AU.wav",
+   "ok": true
+  },
+  {
+   "n": 6,
+   "ch": 1,
+   "who": "BR",
+   "style": "screaming in horror",
+   "text": "AUSTRALIA!",
+   "file": "006_BR.wav",
+   "ok": true
+  },
+  {
+   "n": 7,
+   "ch": 1,
+   "who": "US",
+   "style": "shouting, desperate",
+   "text": "Germany! Now!",
+   "file": "007_US.wav",
+   "ok": true
+  },
+  {
+   "n": 8,
+   "ch": 1,
+   "who": "DE",
+   "style": "shouting under pressure",
+   "text": "Ten seconds!",
+   "file": "008_DE.wav",
+   "ok": true
+  },
+  {
+   "n": 9,
+   "ch": 1,
+   "who": "GB",
+   "style": "shouting, offended and scared",
+   "text": "We have three!",
+   "file": "009_GB.wav",
+   "ok": true
+  },
+  {
+   "n": 10,
+   "ch": 1,
+   "who": "GB",
+   "style": "whispering, out of breath",
+   "text": "Is it over?",
+   "file": "010_GB.wav",
+   "ok": true
+  },
+  {
+   "n": 11,
+   "ch": 1,
+   "who": "US",
+   "style": "slow whisper, realising the horror",
+   "text": "That... was not Germany.",
+   "file": "011_US.wav",
+   "ok": true
+  }
+ ],
+ "errors": []
+}

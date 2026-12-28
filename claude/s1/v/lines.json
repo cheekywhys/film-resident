@@ -1,0 +1,1103 @@
+{
+ "lines": [
+  {
+   "n": 1,
+   "ch": 4,
+   "who": "US",
+   "style": "low, tense, on guard",
+   "text": "Eyes open. Nobody touches anything.",
+   "file": "001_US.wav",
+   "ok": true
+  },
+  {
+   "n": 2,
+   "ch": 4,
+   "who": "CA",
+   "style": "small guilty voice",
+   "text": "Sorry... was that the door?",
+   "file": "002_CA.wav",
+   "ok": true
+  },
+  {
+   "n": 3,
+   "ch": 4,
+   "who": "DE",
+   "style": "quick, focused, typing",
+   "text": "Locked. Give me one minute.",
+   "file": "003_DE.wav",
+   "ok": true
+  },
+  {
+   "n": 4,
+   "ch": 4,
+   "who": "CA",
+   "style": "shocked, then ashamed",
+   "text": "My helmet! ... Sorry.",
+   "file": "004_CA.wav",
+   "ok": true
+  },
+  {
+   "n": 5,
+   "ch": 4,
+   "who": "AU",
+   "style": "relaxed, smiling",
+   "text": "Relax, mate. Our spiders are worse.",
+   "file": "005_AU.wav",
+   "ok": true
+  },
+  {
+   "n": 6,
+   "ch": 4,
+   "who": "BR",
+   "style": "screaming in horror",
+   "text": "AUSTRALIA!",
+   "file": "006_BR.wav",
+   "ok": true
+  },
+  {
+   "n": 7,
+   "ch": 4,
+   "who": "US",
+   "style": "shouting, desperate",
+   "text": "Germany! Now!",
+   "file": "007_US.wav",
+   "ok": true
+  },
+  {
+   "n": 8,
+   "ch": 4,
+   "who": "DE",
+   "style": "shouting under pressure",
+   "text": "Ten seconds!",
+   "file": "008_DE.wav",
+   "ok": true
+  },
+  {
+   "n": 9,
+   "ch": 4,
+   "who": "GB",
+   "style": "shouting, offended and scared",
+   "text": "We have three!",
+   "file": "009_GB.wav",
+   "ok": true
+  },
+  {
+   "n": 10,
+   "ch": 4,
+   "who": "GB",
+   "style": "whispering, out of breath",
+   "text": "Is it over?",
+   "file": "010_GB.wav",
+   "ok": true
+  },
+  {
+   "n": 11,
+   "ch": 4,
+   "who": "US",
+   "style": "slow whisper, realising the horror",
+   "text": "That... was not Germany.",
+   "file": "011_US.wav",
+   "ok": true
+  },
+  {
+   "n": 12,
+   "ch": 1,
+   "who": "IS",
+   "style": "shouting an order, terrified",
+   "text": "Nobody breathe!",
+   "file": "012_IS.wav",
+   "ok": true
+  },
+  {
+   "n": 13,
+   "ch": 1,
+   "who": "AR",
+   "style": "small, guilty",
+   "text": "I already did.",
+   "file": "013_AR.wav",
+   "ok": true
+  },
+  {
+   "n": 14,
+   "ch": 1,
+   "who": "BK",
+   "style": "flat",
+   "text": "Virus released. Doors locked.",
+   "file": "014_BK.wav",
+   "ok": true
+  },
+  {
+   "n": 15,
+   "ch": 1,
+   "who": "CH",
+   "style": "banging on glass, desperate",
+   "text": "Come back! Open this door!",
+   "file": "015_CH.wav",
+   "ok": true
+  },
+  {
+   "n": 16,
+   "ch": 1,
+   "who": "AR",
+   "style": "smiling, then the voice breaks into a growl",
+   "text": "I'm fine. I'm totally... fine...",
+   "file": "016_AR.wav",
+   "ok": true
+  },
+  {
+   "n": 17,
+   "ch": 1,
+   "who": "ES",
+   "style": "whispering, horrified",
+   "text": "Chief... look at your hand.",
+   "file": "017_ES.wav",
+   "ok": true
+  },
+  {
+   "n": 18,
+   "ch": 1,
+   "who": "CH",
+   "style": "in pain, sad, slow",
+   "text": "Write to Germany. Tell him... it is his move.",
+   "file": "018_CH.wav",
+   "ok": true
+  },
+  {
+   "n": 19,
+   "ch": 2,
+   "who": "US",
+   "style": "firm, over helicopter noise",
+   "text": "Twelve of us. One way in.",
+   "file": "019_US.wav",
+   "ok": true
+  },
+  {
+   "n": 20,
+   "ch": 2,
+   "who": "DE",
+   "style": "exact, cold",
+   "text": "A missile hits this city in fourteen minutes. With us, or without us.",
+   "file": "020_DE.wav",
+   "ok": true
+  },
+  {
+   "n": 21,
+   "ch": 2,
+   "who": "CA",
+   "style": "worried",
+   "text": "Is fourteen a lot?",
+   "file": "021_CA.wav",
+   "ok": true
+  },
+  {
+   "n": 22,
+   "ch": 2,
+   "who": "PL",
+   "style": "proud, laughing",
+   "text": "For Poland? Plenty!",
+   "file": "022_PL.wav",
+   "ok": true
+  },
+  {
+   "n": 23,
+   "ch": 2,
+   "who": "FR",
+   "style": "offended",
+   "text": "I did not dress for a basement.",
+   "file": "023_FR.wav",
+   "ok": true
+  },
+  {
+   "n": 24,
+   "ch": 2,
+   "who": "IT",
+   "style": "happy",
+   "text": "I brought lunch.",
+   "file": "024_IT.wav",
+   "ok": true
+  },
+  {
+   "n": 25,
+   "ch": 2,
+   "who": "RU",
+   "style": "completely calm",
+   "text": "Rope is for luggage.",
+   "file": "025_RU.wav",
+   "ok": true
+  },
+  {
+   "n": 26,
+   "ch": 2,
+   "who": "IN",
+   "style": "cheerful, puzzled",
+   "text": "The map says turn left. The map also says never turn left.",
+   "file": "026_IN.wav",
+   "ok": true
+  },
+  {
+   "n": 27,
+   "ch": 2,
+   "who": "GB",
+   "style": "casual, helpful",
+   "text": "Second door on the right. Mind the step.",
+   "file": "027_GB.wav",
+   "ok": true
+  },
+  {
+   "n": 28,
+   "ch": 2,
+   "who": "JP",
+   "style": "suspicious, quiet",
+   "text": "You know this place?",
+   "file": "028_JP.wav",
+   "ok": true
+  },
+  {
+   "n": 29,
+   "ch": 2,
+   "who": "GB",
+   "style": "too quick, innocent",
+   "text": "Lucky guess.",
+   "file": "029_GB.wav",
+   "ok": true
+  },
+  {
+   "n": 30,
+   "ch": 3,
+   "who": "US",
+   "style": "quiet, alert",
+   "text": "Coffee's still warm. So where is everybody?",
+   "file": "030_US.wav",
+   "ok": true
+  },
+  {
+   "n": 31,
+   "ch": 3,
+   "who": "CA",
+   "style": "relieved, polite",
+   "text": "Found them! Excuse me, sir?",
+   "file": "031_CA.wav",
+   "ok": true
+  },
+  {
+   "n": 32,
+   "ch": 3,
+   "who": "IT",
+   "style": "worried",
+   "text": "Mamma mia. When did he last eat?",
+   "file": "032_IT.wav",
+   "ok": true
+  },
+  {
+   "n": 33,
+   "ch": 3,
+   "who": "DE",
+   "style": "dry, uneasy",
+   "text": "I think he is looking at lunch.",
+   "file": "033_DE.wav",
+   "ok": true
+  },
+  {
+   "n": 34,
+   "ch": 3,
+   "who": "US",
+   "style": "shouting",
+   "text": "FIRE!",
+   "file": "034_US.wav",
+   "ok": true
+  },
+  {
+   "n": 35,
+   "ch": 3,
+   "who": "IN",
+   "style": "panicking",
+   "text": "They're not stopping!",
+   "file": "035_IN.wav",
+   "ok": true
+  },
+  {
+   "n": 36,
+   "ch": 3,
+   "who": "PL",
+   "style": "heroic shout",
+   "text": "Everybody, behind my wings!",
+   "file": "036_PL.wav",
+   "ok": true
+  },
+  {
+   "n": 37,
+   "ch": 3,
+   "who": "BR",
+   "style": "desperate shout",
+   "text": "Poland! Give me your hand!",
+   "file": "037_BR.wav",
+   "ok": true
+  },
+  {
+   "n": 38,
+   "ch": 3,
+   "who": "PL",
+   "style": "shouting proudly, from far away",
+   "text": "Tell them Poland did not run!",
+   "file": "038_PL.wav",
+   "ok": true
+  },
+  {
+   "n": 39,
+   "ch": 3,
+   "who": "US",
+   "style": "shaken, then firm",
+   "text": "We split up. Two roads, one lab. Meet at the bottom.",
+   "file": "039_US.wav",
+   "ok": true
+  },
+  {
+   "n": 40,
+   "ch": 5,
+   "who": "FR",
+   "style": "shivering, outraged",
+   "text": "Minus thirty! This is barbaric!",
+   "file": "040_FR.wav",
+   "ok": true
+  },
+  {
+   "n": 41,
+   "ch": 5,
+   "who": "RU",
+   "style": "relaxed, content",
+   "text": "Finally. Summer.",
+   "file": "041_RU.wav",
+   "ok": true
+  },
+  {
+   "n": 42,
+   "ch": 5,
+   "who": "IN",
+   "style": "happy",
+   "text": "Good news! I fixed the heating.",
+   "file": "042_IN.wav",
+   "ok": true
+  },
+  {
+   "n": 43,
+   "ch": 5,
+   "who": "JP",
+   "style": "quiet warning",
+   "text": "Look at the ice.",
+   "file": "043_JP.wav",
+   "ok": true
+  },
+  {
+   "n": 44,
+   "ch": 5,
+   "who": "IN",
+   "style": "slow, scared",
+   "text": "Bad news. I fixed the heating.",
+   "file": "044_IN.wav",
+   "ok": true
+  },
+  {
+   "n": 45,
+   "ch": 5,
+   "who": "RU",
+   "style": "calm",
+   "text": "They woke up hungry.",
+   "file": "045_RU.wav",
+   "ok": true
+  },
+  {
+   "n": 46,
+   "ch": 5,
+   "who": "IT",
+   "style": "nervous lie",
+   "text": "It's nothing! A scratch! From the... pasta.",
+   "file": "046_IT.wav",
+   "ok": true
+  },
+  {
+   "n": 47,
+   "ch": 5,
+   "who": "JP",
+   "style": "grim",
+   "text": "The door closes only from the inside.",
+   "file": "047_JP.wav",
+   "ok": true
+  },
+  {
+   "n": 48,
+   "ch": 5,
+   "who": "FR",
+   "style": "quiet, bitter smile",
+   "text": "Of course it does.",
+   "file": "048_FR.wav",
+   "ok": true
+  },
+  {
+   "n": 49,
+   "ch": 5,
+   "who": "RU",
+   "style": "low, serious",
+   "text": "France. No.",
+   "file": "049_RU.wav",
+   "ok": true
+  },
+  {
+   "n": 50,
+   "ch": 5,
+   "who": "FR",
+   "style": "proud, warm goodbye",
+   "text": "Tell Paris I was magnificent.",
+   "file": "050_FR.wav",
+   "ok": true
+  },
+  {
+   "n": 51,
+   "ch": 5,
+   "who": "RU",
+   "style": "quiet, sad",
+   "text": "He was.",
+   "file": "051_RU.wav",
+   "ok": true
+  },
+  {
+   "n": 52,
+   "ch": 6,
+   "who": "US",
+   "style": "screaming",
+   "text": "RUN!",
+   "file": "052_US.wav",
+   "ok": true
+  },
+  {
+   "n": 53,
+   "ch": 6,
+   "who": "DE",
+   "style": "running, out of breath",
+   "text": "Three dogs! Forty kilometres per hour!",
+   "file": "053_DE.wav",
+   "ok": true
+  },
+  {
+   "n": 54,
+   "ch": 6,
+   "who": "GB",
+   "style": "running, irritated",
+   "text": "Do stop measuring and jump!",
+   "file": "054_GB.wav",
+   "ok": true
+  },
+  {
+   "n": 55,
+   "ch": 6,
+   "who": "CA",
+   "style": "terrified",
+   "text": "I'm slipping! Sorry! Sorry!",
+   "file": "055_CA.wav",
+   "ok": true
+  },
+  {
+   "n": 56,
+   "ch": 6,
+   "who": "BR",
+   "style": "straining, smiling",
+   "text": "You said sorry eleven times today.",
+   "file": "056_BR.wav",
+   "ok": true
+  },
+  {
+   "n": 57,
+   "ch": 6,
+   "who": "BR",
+   "style": "warm, soft goodbye",
+   "text": "Now try \"thank you\".",
+   "file": "057_BR.wav",
+   "ok": true
+  },
+  {
+   "n": 58,
+   "ch": 6,
+   "who": "CA",
+   "style": "crying out",
+   "text": "Thank you! BRAZIL!",
+   "file": "058_CA.wav",
+   "ok": true
+  },
+  {
+   "n": 59,
+   "ch": 6,
+   "who": "RU",
+   "style": "one calm command to a dog",
+   "text": "Sit.",
+   "file": "059_RU.wav",
+   "ok": true
+  },
+  {
+   "n": 60,
+   "ch": 6,
+   "who": "US",
+   "style": "stunned",
+   "text": "How did you...",
+   "file": "060_US.wav",
+   "ok": true
+  },
+  {
+   "n": 61,
+   "ch": 6,
+   "who": "RU",
+   "style": "matter of fact",
+   "text": "At home we have bear.",
+   "file": "061_RU.wav",
+   "ok": true
+  },
+  {
+   "n": 62,
+   "ch": 6,
+   "who": "US",
+   "style": "heavy, quiet",
+   "text": "Eight of us left.",
+   "file": "062_US.wav",
+   "ok": true
+  },
+  {
+   "n": 63,
+   "ch": 7,
+   "who": "DE",
+   "style": "grave",
+   "text": "One dose.",
+   "file": "063_DE.wav",
+   "ok": true
+  },
+  {
+   "n": 64,
+   "ch": 7,
+   "who": "US",
+   "style": "worried",
+   "text": "Is anybody hurt?",
+   "file": "064_US.wav",
+   "ok": true
+  },
+  {
+   "n": 65,
+   "ch": 7,
+   "who": "JP",
+   "style": "calm, honest",
+   "text": "Yes. Me.",
+   "file": "065_JP.wav",
+   "ok": true
+  },
+  {
+   "n": 66,
+   "ch": 7,
+   "who": "IN",
+   "style": "careful, scared",
+   "text": "Italy... your moustache is green.",
+   "file": "066_IN.wav",
+   "ok": true
+  },
+  {
+   "n": 67,
+   "ch": 7,
+   "who": "IT",
+   "style": "nervous",
+   "text": "It's pesto.",
+   "file": "067_IT.wav",
+   "ok": true
+  },
+  {
+   "n": 68,
+   "ch": 7,
+   "who": "RU",
+   "style": "flat",
+   "text": "It is not pesto.",
+   "file": "068_RU.wav",
+   "ok": true
+  },
+  {
+   "n": 69,
+   "ch": 7,
+   "who": "CA",
+   "style": "very small, hiding something",
+   "text": "Sorry, how many doses did you say?",
+   "file": "069_CA.wav",
+   "ok": true
+  },
+  {
+   "n": 70,
+   "ch": 7,
+   "who": "DE",
+   "style": "grave",
+   "text": "One.",
+   "file": "070_DE.wav",
+   "ok": true
+  },
+  {
+   "n": 71,
+   "ch": 7,
+   "who": "CA",
+   "style": "very quiet, scared",
+   "text": "Okay. Never mind.",
+   "file": "071_CA.wav",
+   "ok": true
+  },
+  {
+   "n": 72,
+   "ch": 7,
+   "who": "JP",
+   "style": "firm",
+   "text": "Give it to Italy.",
+   "file": "072_JP.wav",
+   "ok": true
+  },
+  {
+   "n": 73,
+   "ch": 7,
+   "who": "IT",
+   "style": "warm, tender",
+   "text": "In my kitchen, guests eat first.",
+   "file": "073_IT.wav",
+   "ok": true
+  },
+  {
+   "n": 74,
+   "ch": 7,
+   "who": "JP",
+   "style": "angry, voice shaking",
+   "text": "You had no right.",
+   "file": "074_JP.wav",
+   "ok": true
+  },
+  {
+   "n": 75,
+   "ch": 7,
+   "who": "IT",
+   "style": "cheerful, brave, fighting tears",
+   "text": "Arrest me tomorrow. Now go. And finish the lunch!",
+   "file": "075_IT.wav",
+   "ok": true
+  },
+  {
+   "n": 76,
+   "ch": 8,
+   "who": "IN",
+   "style": "focused",
+   "text": "Somebody deleted the first minute.",
+   "file": "076_IN.wav",
+   "ok": true
+  },
+  {
+   "n": 77,
+   "ch": 8,
+   "who": "US",
+   "style": "tense",
+   "text": "Can you get it back?",
+   "file": "077_US.wav",
+   "ok": true
+  },
+  {
+   "n": 78,
+   "ch": 8,
+   "who": "IN",
+   "style": "proud, amused",
+   "text": "My friend, I am India.",
+   "file": "078_IN.wav",
+   "ok": true
+  },
+  {
+   "n": 79,
+   "ch": 8,
+   "who": "JP",
+   "style": "slow, cold",
+   "text": "A white glove.",
+   "file": "079_JP.wav",
+   "ok": true
+  },
+  {
+   "n": 80,
+   "ch": 8,
+   "who": "DE",
+   "style": "slow, cold",
+   "text": "A cup of tea.",
+   "file": "080_DE.wav",
+   "ok": true
+  },
+  {
+   "n": 81,
+   "ch": 8,
+   "who": "GB",
+   "style": "calm, charming, exposed",
+   "text": "In my defence, it was excellent tea.",
+   "file": "081_GB.wav",
+   "ok": true
+  },
+  {
+   "n": 82,
+   "ch": 8,
+   "who": "US",
+   "style": "furious, betrayed",
+   "text": "You did this. You walked in WITH us!",
+   "file": "082_US.wav",
+   "ok": true
+  },
+  {
+   "n": 83,
+   "ch": 8,
+   "who": "GB",
+   "style": "cool, practical",
+   "text": "Somebody had to carry the case out.",
+   "file": "083_GB.wav",
+   "ok": true
+  },
+  {
+   "n": 84,
+   "ch": 8,
+   "who": "IN",
+   "style": "shouting, excited",
+   "text": "Door is open! Go, go, go!",
+   "file": "084_IN.wav",
+   "ok": true
+  },
+  {
+   "n": 85,
+   "ch": 8,
+   "who": "US",
+   "style": "shouting",
+   "text": "India! Move!",
+   "file": "085_US.wav",
+   "ok": true
+  },
+  {
+   "n": 86,
+   "ch": 8,
+   "who": "IN",
+   "style": "hurried, panicking comically",
+   "text": "One second! I must delete my browser history!",
+   "file": "086_IN.wav",
+   "ok": true
+  },
+  {
+   "n": 87,
+   "ch": 9,
+   "who": "GB",
+   "style": "polite, into a radio",
+   "text": "I have the case. Send the lift, please.",
+   "file": "087_GB.wav",
+   "ok": true
+  },
+  {
+   "n": 88,
+   "ch": 9,
+   "who": "BK",
+   "style": "flat",
+   "text": "The lift is for the case.",
+   "file": "088_BK.wav",
+   "ok": true
+  },
+  {
+   "n": 89,
+   "ch": 9,
+   "who": "GB",
+   "style": "offended",
+   "text": "I beg your pardon?",
+   "file": "089_GB.wav",
+   "ok": true
+  },
+  {
+   "n": 90,
+   "ch": 9,
+   "who": "GB",
+   "style": "slowly looking up, terrified but polite",
+   "text": "Switzerland. You look... taller.",
+   "file": "090_GB.wav",
+   "ok": true
+  },
+  {
+   "n": 91,
+   "ch": 10,
+   "who": "US",
+   "style": "shouting",
+   "text": "Aim for the eye!",
+   "file": "091_US.wav",
+   "ok": true
+  },
+  {
+   "n": 92,
+   "ch": 10,
+   "who": "CA",
+   "style": "confused, shouting",
+   "text": "Which one?",
+   "file": "092_CA.wav",
+   "ok": true
+  },
+  {
+   "n": 93,
+   "ch": 10,
+   "who": "IN",
+   "style": "overjoyed, celebrating",
+   "text": "I got it! I got it!",
+   "file": "093_IN.wav",
+   "ok": true
+  },
+  {
+   "n": 94,
+   "ch": 10,
+   "who": "US",
+   "style": "raging scream",
+   "text": "FIRE!",
+   "file": "094_US.wav",
+   "ok": true
+  },
+  {
+   "n": 95,
+   "ch": 10,
+   "who": "JP",
+   "style": "breathing hard",
+   "text": "I cut one. Two came back.",
+   "file": "095_JP.wav",
+   "ok": true
+  },
+  {
+   "n": 96,
+   "ch": 10,
+   "who": "DE",
+   "style": "desperate shout",
+   "text": "Stop shooting! That is my friend!",
+   "file": "096_DE.wav",
+   "ok": true
+  },
+  {
+   "n": 97,
+   "ch": 10,
+   "who": "US",
+   "style": "shouting, furious",
+   "text": "Your friend just killed India!",
+   "file": "097_US.wav",
+   "ok": true
+  },
+  {
+   "n": 98,
+   "ch": 10,
+   "who": "DE",
+   "style": "sad, tender",
+   "text": "Twenty years we play chess by post. He never liked to lose.",
+   "file": "098_DE.wav",
+   "ok": true
+  },
+  {
+   "n": 99,
+   "ch": 10,
+   "who": "BOSS",
+   "style": "almost human for a moment",
+   "text": "Your... move.",
+   "file": "099_BOSS.wav",
+   "ok": true
+  },
+  {
+   "n": 100,
+   "ch": 10,
+   "who": "RU",
+   "style": "straining, calm",
+   "text": "Go. It is only a door.",
+   "file": "100_RU.wav",
+   "ok": true
+  },
+  {
+   "n": 101,
+   "ch": 10,
+   "who": "US",
+   "style": "shouting",
+   "text": "It's ten tons!",
+   "file": "101_US.wav",
+   "ok": true
+  },
+  {
+   "n": 102,
+   "ch": 10,
+   "who": "RU",
+   "style": "weak, small smile",
+   "text": "Small door.",
+   "file": "102_RU.wav",
+   "ok": true
+  },
+  {
+   "n": 103,
+   "ch": 10,
+   "who": "CA",
+   "style": "brave, eager",
+   "text": "The lift needs someone on the button. I can press it!",
+   "file": "103_CA.wav",
+   "ok": true
+  },
+  {
+   "n": 104,
+   "ch": 10,
+   "who": "DE",
+   "style": "dry, gentle",
+   "text": "No. Anyone but Canada.",
+   "file": "104_DE.wav",
+   "ok": true
+  },
+  {
+   "n": 105,
+   "ch": 10,
+   "who": "US",
+   "style": "quiet, understanding",
+   "text": "Germany...",
+   "file": "105_US.wav",
+   "ok": true
+  },
+  {
+   "n": 106,
+   "ch": 10,
+   "who": "DE",
+   "style": "calm goodbye",
+   "text": "You have ninety-nine seconds. Do not waste nine.",
+   "file": "106_DE.wav",
+   "ok": true
+  },
+  {
+   "n": 107,
+   "ch": 10,
+   "who": "DE",
+   "style": "soft, final",
+   "text": "Knight takes queen. Checkmate, old friend.",
+   "file": "107_DE.wav",
+   "ok": true
+  },
+  {
+   "n": 108,
+   "ch": 11,
+   "who": "JP",
+   "style": "cold, exact",
+   "text": "One minute.",
+   "file": "108_JP.wav",
+   "ok": true
+  },
+  {
+   "n": 109,
+   "ch": 11,
+   "who": "US",
+   "style": "shouting",
+   "text": "He's leaving without us!",
+   "file": "109_US.wav",
+   "ok": true
+  },
+  {
+   "n": 110,
+   "ch": 11,
+   "who": "US",
+   "style": "giving in, serious",
+   "text": "Canada. Press something.",
+   "file": "110_US.wav",
+   "ok": true
+  },
+  {
+   "n": 111,
+   "ch": 11,
+   "who": "CA",
+   "style": "cannot believe it, happy",
+   "text": "Really? Which one?",
+   "file": "111_CA.wav",
+   "ok": true
+  },
+  {
+   "n": 112,
+   "ch": 11,
+   "who": "US",
+   "style": "shouting",
+   "text": "ALL OF THEM!",
+   "file": "112_US.wav",
+   "ok": true
+  },
+  {
+   "n": 113,
+   "ch": 11,
+   "who": "CA",
+   "style": "shouting over fireworks",
+   "text": "Sorry, everybody!",
+   "file": "113_CA.wav",
+   "ok": true
+  },
+  {
+   "n": 114,
+   "ch": 11,
+   "who": "JP",
+   "style": "firm",
+   "text": "Hold on to me.",
+   "file": "114_JP.wav",
+   "ok": true
+  },
+  {
+   "n": 115,
+   "ch": 11,
+   "who": "NZ",
+   "style": "cheerful, joking",
+   "text": "Sorry I'm late. Nobody put me on the map.",
+   "file": "115_NZ.wav",
+   "ok": true
+  },
+  {
+   "n": 116,
+   "ch": 12,
+   "who": "US",
+   "style": "quiet",
+   "text": "Don't look.",
+   "file": "116_US.wav",
+   "ok": true
+  },
+  {
+   "n": 117,
+   "ch": 12,
+   "who": "JP",
+   "style": "shouting",
+   "text": "Hold on!",
+   "file": "117_JP.wav",
+   "ok": true
+  },
+  {
+   "n": 118,
+   "ch": 12,
+   "who": "NZ",
+   "style": "laughing with relief",
+   "text": "We're flying! We're still flying!",
+   "file": "118_NZ.wav",
+   "ok": true
+  },
+  {
+   "n": 119,
+   "ch": 12,
+   "who": "JP",
+   "style": "quiet, sad",
+   "text": "Twelve went in.",
+   "file": "119_JP.wav",
+   "ok": true
+  },
+  {
+   "n": 120,
+   "ch": 12,
+   "who": "US",
+   "style": "quiet, warm",
+   "text": "Twelve got us out.",
+   "file": "120_US.wav",
+   "ok": true
+  },
+  {
+   "n": 121,
+   "ch": 12,
+   "who": "CA",
+   "style": "small, scared",
+   "text": "Um... guys?",
+   "file": "121_CA.wav",
+   "ok": true
+  },
+  {
+   "n": 122,
+   "ch": 12,
+   "who": "CA",
+   "style": "tiny whisper, a faint growl at the end",
+   "text": "Sorry.",
+   "file": "122_CA.wav",
+   "ok": true
+  }
+ ],
+ "errors": []
+}
